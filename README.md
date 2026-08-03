@@ -26,3 +26,17 @@ support GGWave audio transfer for network-less devices? If a bridge to `ovos_ski
 
 - [haos-ovos-addons](https://github.com/andlo/haos-ovos-addons) — HAOS Supervisor add-ons (Wyoming bridges, persona, skill config)
 - [haos-ovos-skills](https://github.com/andlo/haos-ovos-skills) — deferred: skills inside a single HAOS container
+
+## About
+
+Part of the **HA-OVOS** project: making it easy for a Home Assistant OS user to discover and
+use OpenVoiceOS, through interfaces that feel native to HAOS. This repo is the web-based skill
+browser — see [haos-ovos-addons](https://github.com/andlo/haos-ovos-addons) for the actual
+Supervisor add-ons and the project's `DEVELOPER.md`.
+
+## License
+
+![license](https://img.shields.io/badge/license-Apache--2.0-blue)
+
+Licensed under the [Apache License 2.0](LICENSE), matching OpenVoiceOS's own project license.
+Note: this repo is a fork of `OpenVoiceOS/OVOS-skills-store`, itself Apache-2.0 licensed.
