@@ -1,0 +1,28 @@
+# ovos-skill-browser
+
+![status](https://img.shields.io/badge/status-work%20in%20progress-orange)
+
+<img src="icon.svg" width="96" height="96" alt="ovos-skill-browser icon">
+
+> 🚧 **Work in progress.** Nothing here has been tested yet. Use at your own risk.
+
+A self-hosted, web-based browser for OpenVoiceOS skills — fork of
+[OpenVoiceOS/OVOS-skills-store](https://github.com/OpenVoiceOS/OVOS-skills-store), which is
+explicitly designed to be forked into your own marketplace. Displays skill metadata (icon,
+description, example phrases, tags) from the community `skills.json` feed, with an "Install
+Skill" button per skill.
+
+Runs outside HAOS — e.g. on the same host as your OVOS stack (Proxmox, a VM, or bare Docker).
+Not a Supervisor add-on; see [haos-ovos-addons](https://github.com/andlo/haos-ovos-addons) for
+what actually installs on HAOS itself.
+
+## Open question (investigate before building)
+
+Does the "Install Skill" button already talk to a live `ovos-core` instance, or does it only
+support GGWave audio transfer for network-less devices? If a bridge to `ovos_skill_manager`
+(OSM) is needed to connect it to a real instance, that bridge is the actual scope of this repo.
+
+## Related repos
+
+- [haos-ovos-addons](https://github.com/andlo/haos-ovos-addons) — HAOS Supervisor add-ons (Wyoming bridges, persona, skill config)
+- [haos-ovos-skills](https://github.com/andlo/haos-ovos-skills) — deferred: skills inside a single HAOS container
