@@ -23,6 +23,7 @@ support GGWave audio transfer for network-less devices? If a bridge to `ovos_ski
 (OSM) is needed to connect it to a real instance, that bridge is the actual scope of this repo.
 
 ## Related repos
+- [ha-ovos-integration](https://github.com/andlo/ha-ovos-integration) — HA integration for shared config & per-skill settings
 
 - [haos-ovos-addons](https://github.com/andlo/haos-ovos-addons) — HAOS Supervisor add-ons (Wyoming bridges, persona, skill config)
 - [haos-ovos-skills](https://github.com/andlo/haos-ovos-skills) — deferred: skills inside a single HAOS container
