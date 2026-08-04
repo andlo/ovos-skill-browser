@@ -1,10 +1,15 @@
 # ovos-skill-browser
 
-![status](https://img.shields.io/badge/status-work%20in%20progress-orange)
+![status](https://img.shields.io/badge/status-archived-lightgrey)
 
 <img src="logo.png" width="96" height="96" alt="OpenVoiceOS logo">
 
-> 🚧 **Work in progress.** Nothing here has been tested yet. Use at your own risk.
+> ⚰️ **Archived — replaced by a different plan.** A standalone web app was the original idea
+> for browsing and installing OVOS skills. It's been replaced by managing skills as **config
+> subentries** directly inside [ha-ovos-integration](https://github.com/andlo/ha-ovos-integration)
+> (one place, same as everything else in HA), backed by a small install API in
+> [haos-ovos-skills](https://github.com/andlo/haos-ovos-skills). See that repo's
+> `DEVELOPER.md` for the current plan. Nothing here was ever built beyond scaffolding.
 
 A self-hosted, web-based browser for OpenVoiceOS skills — fork of
 [OpenVoiceOS/OVOS-skills-store](https://github.com/OpenVoiceOS/OVOS-skills-store), which is
